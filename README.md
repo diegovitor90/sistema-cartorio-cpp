@@ -1,94 +1,64 @@
-# Sistema de Cartório em C++
+# Registry Office System in C++
 
-Projeto acadêmico desenvolvido em C++ para aplicar fundamentos de lógica de programação e simular operações de um sistema de cartório em ambiente de terminal.
+English | [Português](README.pt-BR.md)
 
-## Objetivo
+Beginner academic project that simulates a registry office in the terminal. I built it to practise input and output, conditionals, loops, functions and file handling.
 
-O projeto foi criado para praticar a construção de programas estruturados em C++, incluindo entrada e saída de dados, condicionais, estruturas de repetição, funções e organização de fluxos de atendimento.
+## Features
 
-## Tecnologias
+- Administrator login screen
+- Interactive terminal menu
+- Register a user (CPF, the Brazilian taxpayer number, plus first name, last name and role)
+- Look up a user by CPF
+- Delete a user by CPF
 
-- C++
-- Programação estruturada
-- Terminal/console
-- Git e GitHub
+Each record is saved as a local text file named after the CPF. Updating records is not implemented.
 
-## Funcionalidades
+## Technologies
 
-> Atualize esta lista para refletir somente o que está implementado no arquivo `projeto_cartorio_versao_final.cpp`.
+- C++ with C-style input, output and file functions
+- Structured programming
+- Git and GitHub
 
-- [ ] Cadastro de informações
-- [ ] Consulta de registros
-- [ ] Atualização de dados
-- [ ] Exclusão de registros
-- [ ] Menu interativo no terminal
-- [ ] Validação de entradas
+## Running the project
 
-## Como executar
-
-### Pré-requisitos
-
-É necessário ter um compilador C++ instalado.
-
-Opções comuns:
-
-- Windows: MinGW-w64 ou compilador disponível no Visual Studio
-- Linux: `g++`
-- macOS: Command Line Tools (`clang++`)
-
-### Compilar
-
-No terminal, dentro da pasta do projeto:
+The program uses the Windows console commands `cls` and `pause`, so it is meant for Windows. You need a C++ compiler such as MinGW-w64 or the one in Visual Studio.
 
 ```bash
 g++ projeto_cartorio_versao_final.cpp -o sistema_cartorio
-```
-
-### Executar
-
-#### Windows
-
-```bash
 .\sistema_cartorio.exe
 ```
 
-#### Linux ou macOS
+Use invented data only.
 
-```bash
-./sistema_cartorio
-```
-
-## Estrutura do repositório
+## Repository structure
 
 ```text
 .
-├── projeto_cartorio_versao_final.cpp
-└── README.md
+├── projeto_cartorio_versao_final.cpp        # Final version
+├── Projeto_Cartorio_da_EBAC_versao_teste.cpp # Test version
+├── Projeto_Cartorio_da_EBAC_versao_teste.exe
+├── README.md
+└── README.pt-BR.md
 ```
 
-## Aprendizados
+## Known limitations
 
-Neste projeto, pratiquei:
+- The login does not check the password correctly and must not be treated as security.
+- Input lengths are not validated.
+- Records are stored as unencrypted text.
+- The menu and code comments are in Portuguese.
 
-- Lógica de programação
-- Estruturas condicionais
-- Estruturas de repetição
-- Funções
-- Manipulação de dados em C++
-- Organização de menus e fluxos de um programa de terminal
-- Resolução de problemas por meio de programação
+## Next improvements
 
-## Próximas melhorias
+- Fix the login and validate all input
+- Split the code into header and implementation files
+- Replace simple structures with classes
+- Add automated tests
+- Build a graphical interface or an API for a web version
 
-- Organizar o código em arquivos de cabeçalho e implementação
-- Substituir estruturas simples por classes e orientação a objetos
-- Implementar persistência de dados em arquivo
-- Adicionar testes automatizados
-- Criar interface gráfica ou API para uma futura versão web
+## Author
 
-## Autor
-
-Diego Vitor Lopes Gonçalves Souza  
-Estudante de Engenharia de Software — UNDB
+Diego Vitor Lopes Gonçalves Souza, Software Engineering student at UNDB
 
 [GitHub](https://github.com/diegovitor90)
